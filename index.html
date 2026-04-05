@@ -9,37 +9,58 @@
   <body>
     <header>
       <nav>
-        <a href="index.html">Inicio</a> | <a href="nosotros.html">Nosotros</a> |
-        <a href="tratamientos.html">Tratamientos</a> |
-        <a href="sucursales.html">Sucursales</a> |
-        <a href="contacto.html">Contáctanos</a>
+        <a href="index.html" class="nav-logo">CliniQdent</a>
+        <div class="barra_navegacion">
+          <a href="index.html">Inicio</a> 
+          <a href="nosotros.html">Nosotros</a> 
+          <a href="tratamientos.html">Tratamientos</a> 
+          <a href="sucursales.html">Sucursales</a> 
+          <a href="contacto.html">Contáctanos</a>
+        </div>
       </nav>
     </header>
 
     <main>
-      <br />
-      <h1>Bienvenido a CliniQdent</h1>
-      <p>"Odontología integral y estética"</p>
-      <img
+      <div class="principal">
+      <h1 >Bienvenido a CliniQdent</h1>
+      <p class="slogan">"Odontología integral y estética"</p>
+      <img class="imagen_portada"
         src="imagenes/portada.png"
         alt="es la recepcion de un consultorio dental, con una recepcionista con uniforme azul sentada al frente de un escritorio"
       />
-      <br />
-      <a href="contacto.html">Agenda tu cita</a>
-      <section>
+      <button class="boton_agenda_cita"><a href="contacto.html">Agenda tu cita</a></button>
+      </div>
+      <section class="estadisticas">
+        <div class="stat">
+          <span class="stat-numero">+2000</span>
+          <p>Pacientes atendidos</p>
+        </div>
+        <div class="stat">
+          <span class="stat-numero">+10</span>
+          <p>Años de experiencia</p>
+        </div>
+        <div class="stat">
+          <span class="stat-numero">+2</span>
+          <p>Sucursales</p>
+        </div>
+        <div class="stat">
+          <span class="stat-numero">+6</span>
+          <p>Especialidades</p>
+        </div>
+      </section>
+      <section class="conocenos">
         <h2>Conócenos</h2>
-        <video
+        <video class="video_conocenos"
           src="videos/video_dental.mp4"
           controls
           autoplay
           width="50%"
         ></video>
-        <br />
-      </section>
-      <h1><a href="tratamientos.html">Nuestros servicios</a></h1>
+      </section class="tratamientos">
+      <h2 class="titulo_tratamientos"><a href="tratamientos.html">Nuestros servicios</a></h2>
 
-      <section>
-        <ul>
+      <section class="lista_tratamientos">
+        <ul class="lista_tratamientos">
           <li>
             <article>
               <figure>
@@ -108,18 +129,53 @@
           </li>
         </ul>
       </section>
+      <section class="testimonios">
+        <h2>Lo que dicen nuestros pacientes</h2>
+        <div class="testimonios-grid">
+          <article class="testimonio">
+            <p>“Excelente atención, me sentí muy cómodo desde el primer momento.”</p>
+            <span class="testimonio-autor">— Juan P.</span>
+          </article>
+          <article class="testimonio">
+            <p>“El mejor consultorio de la ciudad, modernos y muy profesionales.”</p>
+            <span class="testimonio-autor">— María G.</span>
+          </article>
+          <article class="testimonio">
+            <p>“Mi sonrisa cambió completamente, los recomiendo sin dudarlo.”</p>
+            <span class="testimonio-autor">— Carla M.</span>
+          </article>
+        </div>
+      </section>
+      <section class="cta-banner">
+        <h2>¿Listo para lucir tu mejor sonrisa?</h2>
+        <p>Agenda tu cita hoy y recibe una evaluación sin costo.</p>
+        <a href="contacto.html" class="btn-cita">Reservar ahora</a>
+      </section>
     </main>
 
-    <footer>
-      <div>
+     <footer>
+      <div class="footer-contenido">
+        <div class="footer-marca">
+          <h2>CliniQdent</h2>
+          <p>Odontología integral y estética</p>
+        </div>
         <div>
           <h3>Síguenos</h3>
-          <div>
-            <img src="imagenes/facebook.png" alt="Facebook" />
-            <img src="imagenes/whatsapps.png" alt="WhatsApp" />
-            <img src="imagenes/instagram.png" alt="Instagram" />
+          <div class="footer-redes">
+          
+              <img src="imagenes/facebook.png" alt="Facebook" />
+              <a href="https://www.facebook.com" target="_blank"></a>
+           
+              <img src="imagenes/whatsapps.png" alt="WhatsApp" /><a
+                href="https://www.whatsapp.com"
+                target="_blank"
+              ></a>
+            
+              <img src="imagenes/instagram.png" alt="Instagram" />
+              <a href="https://www.instagram.com" target="_blank"></a>
+            
           </div>
-          <div>
+          <div class="footer-libro">
             <p>Libro de reclamaciones</p>
             <img
               src="imagenes/libro_reclamaciones.png"
@@ -135,7 +191,7 @@
         </div>
       </div>
 
-      <div>
+      <div class="footer-copy">
         <p>Copyright © 2026 CliniQdent. Todos los derechos reservados</p>
       </div>
     </footer>

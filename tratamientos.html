@@ -9,112 +9,223 @@
   <body>
     <header>
       <nav>
-        <a href="index.html">Inicio</a> | <a href="nosotros.html">Nosotros</a> |
-        <a href="tratamientos.html">Tratamientos</a> |
-        <a href="sucursales.html">Sucursales</a> |
-        <a href="contacto.html">Contáctanos</a>
+        <a href="index.html" class="nav-logo">CliniQdent</a>
+        <div class="barra_navegacion">
+          <a href="index.html">Inicio</a>
+          <a href="nosotros.html">Nosotros</a>
+          <a href="tratamientos.html">Tratamientos</a>
+          <a href="sucursales.html">Sucursales</a>
+          <a href="contacto.html">Contáctanos</a>
+        </div>
       </nav>
     </header>
     <main>
-      <h1>Tratamientos</h1>
-      <ul>
-        <li>
-          Ortodocia <br />
-          <p>
-            La ortodoncia es la especialidad de la odontología que corrige la
-            posición de los dientes y la mordida para mejorar la salud bucal y
-            la estética de la sonrisa.
-          </p>
-          <br />
+      <div class="tratamientos-intro">
+        <h1>Nuestros Tratamientos</h1>
+        <p>
+          Ofrecemos una amplia gama de servicios dentales con tecnología
+          moderna, materiales de calidad y un equipo especializado comprometido
+          con tu salud y comodidad.
+        </p>
+      </div>
+      <ul class="tratamientos">
+        <li class="tratamiento-item">
           <img
             src="imagenes/ortodoncia.jpg"
-            alt="Tratamiento de ortodoncia, una niña sonrriendo"
+            alt="Tratamiento de ortodoncia, una niña sonriendo"
           />
+          <div class="tratamiento-texto">
+            <!-- NUEVO: etiqueta con info clave del tratamiento -->
+            <span class="tratamiento-tag">Evaluación sin costo</span>
+            <h3>Ortodoncia</h3>
+            <p>
+              La ortodoncia corrige la posición de los dientes y la mordida,
+              mejorando tanto la salud bucal como la estética de tu sonrisa con
+              brackets o alineadores.
+            </p>
+            <div class="tratamiento-meta">
+              <span><strong>Duración:</strong> 12 – 24 meses</span>
+              <span><strong>Para quién:</strong> Niños y adultos</span>
+              <span><strong>Modalidad:</strong> Brackets o alineadores</span>
+            </div>
+            <ul class="tratamiento-beneficios">
+              <li>Corrige apilamientos, espacios y mordida cruzada</li>
+              <li>Mejora la higiene dental al alinear los dientes</li>
+              <li>Resultados estéticos visibles desde los primeros meses</li>
+              <li>Seguimiento mensual personalizado</li>
+            </ul>
+            <a href="contacto.html" class="btn-agendar">Agendar cita</a>
+          </div>
         </li>
-        <li>
-          Restauraciones y curaciones <br />
-          <p>
-            Restauraciones dentales: Son procedimientos que reconstruyen la
-            parte dañada del diente con materiales especiales para devolverle su
-            forma, función y apariencia.<br />
-            Curaciones dentales: Son tratamientos que eliminan la caries y
-            limpian el diente afectado para detener el daño y evitar que avance.
-          </p>
-          <br />
+
+        <li class="tratamiento-item">
           <img
             src="imagenes/curaciones.jpg"
-            alt="Tratamiento de curacione dental, una doctora con uniforme azul realizando curaciones dentales a una niña"
+            alt="Doctora realizando curaciones dentales a una niña"
           />
+          <div class="tratamiento-texto">
+            <span class="tratamiento-tag">Sin dolor</span>
+            <h3>Restauraciones y Curaciones</h3>
+            <p>
+              Recuperamos la forma, función y estética de tus dientes eliminando
+              las caries y rellenando con materiales del color de tu diente
+              natural.
+            </p>
+            <div class="tratamiento-meta">
+              <span><strong>Duración:</strong> 30 – 60 min</span>
+              <span><strong>Para quién:</strong> Todas las edades</span>
+              <span><strong>Material:</strong> Resina estética</span>
+            </div>
+            <ul class="tratamiento-beneficios">
+              <li>Elimina la caries y detiene su avance</li>
+              <li>Resultado natural: el color se adapta a tu diente</li>
+              <li>Procedimiento rápido en una sola sesión</li>
+              <li>Sin dolor gracias a la anestesia local</li>
+            </ul>
+            <a href="contacto.html" class="btn-agendar">Agendar cita</a>
+          </div>
         </li>
-        <li>
-          Exodoncia <br />
-          <p>
-            La exodoncia dental es el procedimiento mediante el cual se extrae
-            un diente que está dañado, infectado o no puede ser reparado, con el
-            fin de proteger la salud bucal del paciente.
-          </p>
-          <br />
+
+        <li class="tratamiento-item">
           <img
             src="imagenes/exodoncia.jpg"
-            alt="Tratamiento de exodoncia, la docotra esta extrayendo el diente a un joven"
+            alt="Doctora extrayendo un diente a un joven"
           />
+          <div class="tratamiento-texto">
+            <span class="tratamiento-tag">Con anestesia local</span>
+            <h3>Exodoncia</h3>
+            <p>
+              Extracción dental profesional y segura cuando el diente ya no
+              puede ser recuperado, realizada con técnicas modernas para
+              minimizar molestias.
+            </p>
+            <div class="tratamiento-meta">
+              <span><strong>Duración:</strong> 20 – 45 min</span>
+              <span><strong>Recuperación:</strong> 2 – 3 días</span>
+              <span><strong>Anestesia:</strong> Local</span>
+            </div>
+            <ul class="tratamiento-beneficios">
+              <li>Alivia el dolor causado por un diente infectado</li>
+              <li>Previene que la infección se extienda</li>
+              <li>Técnica mínimamente invasiva</li>
+              <li>Indicaciones postoperatorias detalladas</li>
+            </ul>
+            <a href="contacto.html" class="btn-agendar">Agendar cita</a>
+          </div>
         </li>
-        <li>
-          Prótesis <br />
-          <p>
-            Las prótesis dentales son dispositivos diseñados para reemplazar uno
-            o varios dientes perdidos, devolviendo la función masticatoria y
-            mejorando la estética y la sonrisa del paciente.
-          </p>
-          <br />
+
+        <li class="tratamiento-item">
           <img
             src="imagenes/protesis.jpg"
-            alt="protesis totales superior e inferior"
+            alt="Prótesis dentales totales superior e inferior"
           />
+          <div class="tratamiento-texto">
+            <span class="tratamiento-tag">Personalizada</span>
+            <h3>Prótesis Dentales</h3>
+            <p>
+              Reemplazamos los dientes perdidos con prótesis totales o parciales
+              que devuelven la función masticatoria y una sonrisa natural y
+              segura.
+            </p>
+            <div class="tratamiento-meta">
+              <span
+                ><strong>Duración:</strong> 2 – 4 semanas (fabricación)</span
+              >
+              <span><strong>Tipo:</strong> Total o parcial</span>
+              <span><strong>Material:</strong> Acrílico o porcelana</span>
+            </div>
+            <ul class="tratamiento-beneficios">
+              <li>Restaura la capacidad de masticar y hablar con normalidad</li>
+              <li>Mejora la estética y la confianza al sonreír</li>
+              <li>Diseño personalizado según tu fisionómía</li>
+              <li>Ajustes sin costo incluidos</li>
+            </ul>
+            <a href="contacto.html" class="btn-agendar">Agendar cita</a>
+          </div>
         </li>
-        <li>
-          Radiografías digitales <br />
-          <p>
-            Las radiografías digitales dentales son imágenes tomadas con
-            tecnología digital que permiten al dentista observar dientes, raíces
-            y huesos con mayor claridad, rapidez y menor exposición a radiación,
-            facilitando un diagnóstico más preciso.
-          </p>
-          <br />
+
+        <li class="tratamiento-item">
           <img
             src="imagenes/radiografias.jpg"
-            alt="una doctora con su asitentes estan tomando una radiografía digital a un paciente"
+            alt="Doctora tomando radiografía digital a un paciente"
           />
+          <div class="tratamiento-texto">
+            <span class="tratamiento-tag">Baja radiación</span>
+            <h3>Radiografías Digitales</h3>
+            <p>
+              Diagnóstico preciso con tecnología digital que reduce la
+              exposición a radiación en un 80% respecto a las radiografías
+              convencionales.
+            </p>
+            <div class="tratamiento-meta">
+              <span><strong>Duración:</strong> 5 – 10 min</span>
+              <span><strong>Resultado:</strong> Inmediato</span>
+              <span><strong>Radiación:</strong> 80% menor</span>
+            </div>
+            <ul class="tratamiento-beneficios">
+              <li>
+                Detecta caries, infecciones y pérdida ósea invisible al ojo
+              </li>
+              <li>Imágenes de alta resolución en pantalla al instante</li>
+              <li>Mínima exposición a radiación, segura para niños</li>
+              <li>Base para cualquier plan de tratamiento</li>
+            </ul>
+            <a href="contacto.html" class="btn-agendar">Agendar cita</a>
+          </div>
         </li>
-        <li>
-          Profilaxis y destartaje <br />
-          <p>
-            La limpieza dental es un procedimiento profesional que elimina la
-            placa y el sarro acumulados en los dientes para prevenir caries,
-            enfermedades de las encías y mantener una buena salud bucal.
-          </p>
-          <br />
+
+        <li class="tratamiento-item">
           <img
             src="imagenes/profilaxis.jpg"
-            alt="la doctora esta realizando una profilaxis dental a un paciente"
+            alt="Doctora realizando profilaxis dental a un paciente"
           />
+          <div class="tratamiento-texto">
+            <span class="tratamiento-tag">Preventivo</span>
+            <h3>Profilaxis y Destartaje</h3>
+            <p>
+              Limpieza dental profesional que elimina placa y sarro acumulados,
+              previniendo caries y enfermedades de las encías. Recomendada cada
+              6 meses.
+            </p>
+            <div class="tratamiento-meta">
+              <span><strong>Duración:</strong> 45 – 60 min</span>
+              <span><strong>Frecuencia:</strong> Cada 6 meses</span>
+              <span><strong>Para quién:</strong> Todas las edades</span>
+            </div>
+            <ul class="tratamiento-beneficios">
+              <li>Elimina el sarro que el cepillado no puede quitar</li>
+              <li>Previene la periodontitis y pérdida de dientes</li>
+              <li>Deja los dientes más blancos y la boca fresca</li>
+              <li>Incluye asesoría de higiene personalizada</li>
+            </ul>
+            <a href="contacto.html" class="btn-agendar">Agendar cita</a>
+          </div>
         </li>
       </ul>
-      <br />
-      <a href="index.html">Volver al inicio</a>
-      <br /><br />
+      <a class="btn-volver" href="index.html">← Volver al inicio</a>
     </main>
 
     <footer>
-      <div>
+      <div class="footer-contenido">
+        <div class="footer-marca">
+          <h2>CliniQdent</h2>
+          <p>Odontología integral y estética</p>
+        </div>
         <div>
           <h3>Síguenos</h3>
-          <div>
+          <div class="footer-redes">
             <img src="imagenes/facebook.png" alt="Facebook" />
-            <img src="imagenes/whatsapps.png" alt="WhatsApp" />
+            <a href="https://www.facebook.com" target="_blank"></a>
+
+            <img src="imagenes/whatsapps.png" alt="WhatsApp" /><a
+              href="https://www.whatsapp.com"
+              target="_blank"
+            ></a>
+
             <img src="imagenes/instagram.png" alt="Instagram" />
+            <a href="https://www.instagram.com" target="_blank"></a>
           </div>
-          <div>
+          <div class="footer-libro">
             <p>Libro de reclamaciones</p>
             <img
               src="imagenes/libro_reclamaciones.png"
@@ -130,7 +241,7 @@
         </div>
       </div>
 
-      <div>
+      <div class="footer-copy">
         <p>Copyright © 2026 CliniQdent. Todos los derechos reservados</p>
       </div>
     </footer>

@@ -9,89 +9,169 @@
   <body>
     <header>
       <nav>
-        <a href="index.html">Inicio</a> | <a href="nosotros.html">Nosotros</a> |
-        <a href="tratamientos.html">Tratamientos</a> |
-        <a href="sucursales.html">Sucursales</a> |
-        <a href="contacto.html">Contáctanos</a>
+        <a href="index.html" class="nav-logo">CliniQdent</a>
+        <div class="barra_navegacion">
+          <a href="index.html">Inicio</a>
+          <a href="nosotros.html">Nosotros</a>
+          <a href="tratamientos.html">Tratamientos</a>
+          <a href="sucursales.html">Sucursales</a>
+          <a href="contacto.html">Contáctanos</a>
+        </div>
       </nav>
     </header>
     <main>
       <section>
         <h1>Contáctanos</h1>
+        <div class="contacto-info-grid">
+          <div class="contacto-info-card">
+            <span class="info-icono">&#128222;</span>
+            <h3>Teléfono</h3>
+            <p>+51 944 123 456</p>
+            <p>+51 944 789 012</p>
+          </div>
+          <div class="contacto-info-card">
+            <span class="info-icono">&#128140;</span>
+            <h3>Correo</h3>
+            <p>contacto@cliniqdent.pe</p>
+          </div>
+          <div class="contacto-info-card">
+            <span class="info-icono">&#128205;</span>
+            <h3>Sucursales</h3>
+            <p>Pueblo Nuevo y Chepén</p>
+          </div>
+          <div class="contacto-info-card">
+            <span class="info-icono">&#128336;</span>
+            <h3>Horario</h3>
+            <p>Lun-Vie: 8AM - 7PM</p>
+            <p>Sáb: 8AM - 12PM</p>
+          </div>
+        </div>
+      </section>
+
+      <section>
         <h2>Centro de ayuda y preguntas previas al servicio</h2>
-        <div>
+        <div class="tabla_contactanos">
           <form>
-            <div>
+            <div class="campo">
               <label for="name">Nombres:</label>
               <input type="text" id="name" required />
             </div>
-            <br />
-            <div>
+            <div class="campo">
               <label for="last_name">Apellidos:</label>
               <input type="text" id="last_name" required />
             </div>
-            <br />
-            <div>
-              <label for="email">Email: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</label>
+
+            <div class="campo">
+              <label for="email">Email:</label>
               <input type="email" id="email" required />
             </div>
-            <br />
-            <div>
-              <label for="phone">Celular:&nbsp;&nbsp;&nbsp;&nbsp;</label>
+
+            <div class="campo">
+              <label for="phone">Celular:</label>
               <input type="number" id="phone" required />
             </div>
-            <br />
-            <div>
-              <label for="mensaje">Mensaje:&nbsp;&nbsp;</label>
+
+            <div class="campo">
+              <label for="mensaje">Mensaje:</label>
               <textarea name="mensaje" id="mensaje" rows="10"></textarea>
             </div>
-            <br />
-            <div>
+
+            <div class="campo-checkbox">
               <input type="checkbox" id="terminos" required />
               <label for="terminos">Acepto términos y condiciones</label>
             </div>
-            <br />
+
             <div>
-              <button type="submit">Registrate</button>
+              <button type="submit">Regístrate</button>
             </div>
           </form>
         </div>
       </section>
-      <br />
 
       <section>
         <h2>Nuestros canales de atención al cliente</h2>
         <p>Puedes contactarnos de las siguientes formas</p>
-        <ul>
+        <ul class="canales-lista">
           <li>
-            <img src="imagenes/whatsapps.png" alt="WhatsApp" /><br />
+            <img src="imagenes/whatsapps.png" alt="WhatsApp" />
             <a href="https://www.whatsapp.com" target="_blank">WhatsApp</a>
           </li>
-          <br />
           <li>
-            <img src="imagenes/instagram.png" alt="Instagram" /><br />
+            <img src="imagenes/instagram.png" alt="Instagram" />
             <a href="https://www.instagram.com" target="_blank">Instagram</a>
           </li>
-          <br />
           <li>
-            <img src="imagenes/facebook.png" alt="Facebook" /><br />
+            <img src="imagenes/facebook.png" alt="Facebook" />
             <a href="https://www.facebook.com" target="_blank">Facebook</a>
           </li>
         </ul>
       </section>
-      <br />
-      <a href="index.html">Volver al inicio</a>
+      <section>
+        <h2>Preguntas Frecuentes</h2>
+        <div class="faq-lista">
+          <div class="faq-item">
+            <h3>¿Necesito cita previa para ser atendido?</h3>
+            <p>
+              Sí, recomendamos agendar tu cita por WhatsApp, redes sociales o el
+              formulario de esta página para garantizarte una atención puntual y
+              personalizada.
+            </p>
+          </div>
+          <div class="faq-item">
+            <h3>¿Aceptan seguros médicos?</h3>
+            <p>
+              Actualmente no trabajamos con seguros, pero ofrecemos precios
+              accesibles y planes de pago flexibles para cada paciente.
+            </p>
+          </div>
+          <div class="faq-item">
+            <h3>¿Hay atención de urgencias dentales?</h3>
+            <p>
+              Sí. Atendemos urgencias dentales dentro de nuestro horario.
+              Llámanos o escríbenos por WhatsApp para coordinar tu atención lo
+              antes posible.
+            </p>
+          </div>
+          <div class="faq-item">
+            <h3>¿Tienen atención para niños?</h3>
+            <p>
+              Claro que sí. Contamos con un ambiente amigable y especialistas
+              con experiencia en odontopediatría para los más pequeños.
+            </p>
+          </div>
+          <div class="faq-item">
+            <h3>¿Cuánto tiempo dura una consulta de evaluación?</h3>
+            <p>
+              La primera consulta de evaluación dura aproximadamente 30 minutos,
+              tiempo en el que el especialista revisará tu salud bucal y te
+              explicará el plan de tratamiento.
+            </p>
+          </div>
+        </div>
+      </section>
+      <a class="btn-volver" href="index.html">← Volver al inicio</a>
     </main>
     <footer>
-      <div>
+      <div class="footer-contenido">
+        <div class="footer-marca">
+          <h2>CliniQdent</h2>
+          <p>Odontología integral y estética</p>
+        </div>
         <div>
           <h3>Síguenos</h3>
-          <div>
+          <div class="footer-redes">
             <img src="imagenes/facebook.png" alt="Facebook" />
-            <img src="imagenes/whatsapps.png" alt="WhatsApp" />
+            <a href="https://www.facebook.com" target="_blank"></a>
+
+            <img src="imagenes/whatsapps.png" alt="WhatsApp" /><a
+              href="https://www.whatsapp.com"
+              target="_blank"
+            ></a>
+
             <img src="imagenes/instagram.png" alt="Instagram" />
+            <a href="https://www.instagram.com" target="_blank"></a>
           </div>
-          <div>
+          <div class="footer-libro">
             <p>Libro de reclamaciones</p>
             <img
               src="imagenes/libro_reclamaciones.png"
@@ -107,7 +187,7 @@
         </div>
       </div>
 
-      <div>
+      <div class="footer-copy">
         <p>Copyright © 2026 CliniQdent. Todos los derechos reservados</p>
       </div>
     </footer>

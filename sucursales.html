@@ -9,10 +9,14 @@
   <body>
     <header>
       <nav>
-        <a href="index.html">Inicio</a> | <a href="nosotros.html">Nosotros</a> |
-        <a href="tratamientos.html">Tratamientos</a> |
-        <a href="sucursales.html">Sucursales</a> |
-        <a href="contacto.html">Contáctanos</a>
+        <a href="index.html" class="nav-logo">CliniQdent</a>
+        <div class="barra_navegacion">
+          <a href="index.html">Inicio</a>
+          <a href="nosotros.html">Nosotros</a>
+          <a href="tratamientos.html">Tratamientos</a>
+          <a href="sucursales.html">Sucursales</a>
+          <a href="contacto.html">Contáctanos</a>
+        </div>
       </nav>
     </header>
 
@@ -29,15 +33,33 @@
           listos para hacerte sonreír!
         </p>
       </div>
-      <div id="sucursal1">
-        <h2>Sucursal 01</h2>
+      <div class="sucursal-bloque">
+        <h2>Sucursal 01 - Pueblo Nuevo</h2>
+        <div class="sucursal-datos">
+          <div class="sucursal-dato">
+            &#128205;
+            <span
+              ><strong>Dirección:</strong> Plaza de Armas, Pueblo Nuevo, La
+              Libertad</span
+            >
+          </div>
+          <div class="sucursal-dato">
+            &#128222; <span><strong>Teléfono:</strong> +51 944 123 456</span>
+          </div>
+          <div class="sucursal-dato">
+            &#128140;
+            <span><strong>Email:</strong> pueblonuevo@cliniqdent.pe</span>
+          </div>
+        </div>
         <p>
           Encuentranos en esta dirección 01:
+
           <a
             href="https://www.google.com/maps/place/Plaza+de+armas+Pueblo+Nuevo/@-7.1928126,-79.5188897,16.5z/data=!4m6!3m5!1s0x904d3183c7274617:0x85de6dbab49be66f!8m2!3d-7.1884238!4d-79.5149565!16s%2Fg%2F11h0wjk7qh?entry=ttu&g_ep=EgoyMDI2MDIxOC4wIKXMDSoASAFQAw%3D%3D"
             target="_blank"
             >Abrir en Google Maps</a
-          ><br />
+          >
+
           <iframe
             src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d7916.840218135889!2d-79.5188897!3d-7.1928126!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x904d3183c7274617%3A0x85de6dbab49be66f!2sPlaza%20de%20armas%20Pueblo%20Nuevo!5e0!3m2!1ses-419!2spe!4v1773525008109!5m2!1ses-419!2spe"
             width="600"
@@ -49,16 +71,32 @@
           ></iframe>
         </p>
       </div>
-      <div id="sucursal2">
-        <h2>Sucursal 02</h2>
+      <div class="sucursal-bloque">
+        <h2>Sucursal 02 - Chepén</h2>
+        <div class="sucursal-datos">
+          <div class="sucursal-dato">
+            &#128205;
+            <span
+              ><strong>Dirección:</strong> Plaza de Armas, Chepén, La
+              Libertad</span
+            >
+          </div>
+          <div class="sucursal-dato">
+            &#128222; <span><strong>Teléfono:</strong> +51 944 789 012</span>
+          </div>
+          <div class="sucursal-dato">
+            &#128140; <span><strong>Email:</strong> chepen@cliniqdent.pe</span>
+          </div>
+        </div>
         <p>
           Encuentranos en esta dirección 02:
+
           <a
             href="https://www.google.com/maps/place/Plaza+de+Armas+de+Chep%C3%A9n/@-7.2271923,-79.4296879,17z/data=!3m1!4b1!4m6!3m5!1s0x904d3380bde312bd:0xfa430c02631910fe!8m2!3d-7.2271923!4d-79.4296879!16s%2Fg%2F11c4ww9z0w?entry=ttu&g_ep=EgoyMDI2MDIxOC4wIKXMDSoASAFQAw%3D%3D"
             target="_blank"
             >Abrir en Google Maps</a
           >
-          <br />
+
           <iframe
             src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3958.1196408488354!2d-79.4296879!3d-7.2271923!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x904d3380bde312bd%3A0xfa430c02631910fe!2sPlaza%20de%20Armas%20de%20Chep%C3%A9n!5e0!3m2!1ses-419!2spe!4v1773525071291!5m2!1ses-419!2spe"
             width="600"
@@ -70,9 +108,9 @@
           ></iframe>
         </p>
       </div>
-      <div id="horario">
+      <div class="horario-tabla">
         <h3>Cuadro de Atención General</h3>
-        <table border="1" cellpadding="10" cellspacing="0">
+        <table>
           <thead>
             <tr>
               <th>Día</th>
@@ -94,21 +132,31 @@
           </tbody>
         </table>
       </div>
-      <br />
-      <a href="index.html">Volver al inicio</a>
-      <br /><br />
+
+      <a class="btn-volver" href="index.html">← Volver al inicio</a>
     </main>
 
     <footer>
-      <div>
+      <div class="footer-contenido">
+        <div class="footer-marca">
+          <h2>CliniQdent</h2>
+          <p>Odontología integral y estética</p>
+        </div>
         <div>
           <h3>Síguenos</h3>
-          <div>
+          <div class="footer-redes">
             <img src="imagenes/facebook.png" alt="Facebook" />
-            <img src="imagenes/whatsapps.png" alt="WhatsApp" />
+            <a href="https://www.facebook.com" target="_blank"></a>
+
+            <img src="imagenes/whatsapps.png" alt="WhatsApp" /><a
+              href="https://www.whatsapp.com"
+              target="_blank"
+            ></a>
+
             <img src="imagenes/instagram.png" alt="Instagram" />
+            <a href="https://www.instagram.com" target="_blank"></a>
           </div>
-          <div>
+          <div class="footer-libro">
             <p>Libro de reclamaciones</p>
             <img
               src="imagenes/libro_reclamaciones.png"
@@ -124,7 +172,7 @@
         </div>
       </div>
 
-      <div>
+      <div class="footer-copy">
         <p>Copyright © 2026 CliniQdent. Todos los derechos reservados</p>
       </div>
     </footer>

@@ -9,10 +9,14 @@
   <body>
     <header>
       <nav>
-        <a href="index.html">Inicio</a> | <a href="nosotros.html">Nosotros</a> |
-        <a href="tratamientos.html">Tratamientos</a> |
-        <a href="sucursales.html">Sucursales</a> |
-        <a href="contacto.html">Contáctanos</a>
+        <a href="index.html" class="nav-logo">CliniQdent</a>
+        <div class="barra_navegacion">
+          <a href="index.html">Inicio</a>
+          <a href="nosotros.html">Nosotros</a>
+          <a href="tratamientos.html">Tratamientos</a>
+          <a href="sucursales.html">Sucursales</a>
+          <a href="contacto.html">Contáctanos</a>
+        </div>
       </nav>
     </header>
     <main>
@@ -26,6 +30,7 @@
           cuidando las sonrisas de nuestra comunidad.
         </p>
         <img
+          class="nosotros-img"
           src="imagenes/doctores.jpg"
           alt="tres doctoras y un doctor , con uniformes blancos y celestes"
         />
@@ -34,22 +39,22 @@
           estética y salud integral.
         </p>
       </section>
-      <section>
+      <section class="mision_vision">
         <h2>Misión y Visión</h2>
         <p>
-          Misión: Brindar soluciones dentales integrales con los más altos
-          estándares de calidad, asegurando que cada paciente se sienta seguro y
-          bien atendido.
+          <strong>Misión:</strong> Brindar soluciones dentales integrales con
+          los más altos estándares de calidad, asegurando que cada paciente se
+          sienta seguro y bien atendido.
         </p>
         <p>
-          Visión: Ser la clínica dental líder en la región, reconocida por
-          nuestra innovación tecnológica y por crear las sonrisas más saludables
-          del país.
+          <strong>Visión:</strong> Ser la clínica dental líder en la región,
+          reconocida por nuestra innovación tecnológica y por crear las sonrisas
+          más saludables del país.
         </p>
       </section>
       <section>
         <h2>¿Por qué elegir CliniQdent?</h2>
-        <ul>
+        <ul class="lista_elegir">
           <li>
             Atención Personalizada: No somos una clínica más; conocemos a
             nuestros pacientes por su nombre.
@@ -71,27 +76,106 @@
       <section>
         <h2>Nuestros Valores</h2>
         <p>Trabajamos bajo cuatro pilares fundamentales:</p>
-        <ol>
+        <ol class="lista_valores">
           <li>Responsabilidad médica.</li>
           <li>Honestidad en los diagnósticos.</li>
           <li>Empatía con el paciente.</li>
           <li>Excelencia en el servicio.</li>
         </ol>
       </section>
-      <br />
-      <a href="index.html">Volver al inicio</a>
+
+      <section>
+        <h2>Nuestro Equipo</h2>
+        <p>
+          Contamos con especialistas certificados, comprometidos con tu salud
+          bucal.
+        </p>
+        <div class="equipo-grid">
+          <div class="equipo-card">
+            <div class="equipo-avatar">&#128104;&#8205;&#9877;&#65039;</div>
+            <h3>Dr. Carlos Yen</h3>
+            <span class="equipo-especialidad">Ortodoncista</span>
+            <p>
+              Especialista en ortodoncia correctiva, con más de 12 años de
+              experiencia.
+            </p>
+          </div>
+          <div class="equipo-card">
+            <div class="equipo-avatar">&#128105;&#8205;&#9877;&#65039;</div>
+            <h3>Dra. Ana Castro</h3>
+            <span class="equipo-especialidad">Odontología General</span>
+            <p>
+              Fundadora de la clínica, experta en restauraciones y estética
+              dental.
+            </p>
+          </div>
+          <div class="equipo-card">
+            <div class="equipo-avatar">&#128105;&#8205;&#9877;&#65039;</div>
+            <h3>Dra. Lucía Ruiz</h3>
+            <span class="equipo-especialidad">Periódontologa</span>
+            <p>
+              Especialista en tratamiento de encías y salud bucal preventiva.
+            </p>
+          </div>
+          <div class="equipo-card">
+            <div class="equipo-avatar">&#128104;&#8205;&#9877;&#65039;</div>
+            <h3>Dr. Miguel Torres</h3>
+            <span class="equipo-especialidad">Cirujano Oral</span>
+            <p>
+              Experto en exodoncias y procedimientos quirúrgicos orales
+              complejos.
+            </p>
+          </div>
+        </div>
+      </section>
+      <section>
+        <h2>Tecnología y Certificaciones</h2>
+        <p>
+          En CliniQdent invertimos constantemente en equipos de última
+          generación para ofrecerte tratamientos más rápidos, seguros y cómodos.
+        </p>
+        <ul class="nosotros-lista">
+          <li>
+            <strong>Radiografías digitales:</strong> Menor exposición a
+            radiación con mayor precisión diagnóstica.
+          </li>
+          <li>
+            <strong>Sistema de esterilización certificado:</strong> Todos
+            nuestros instrumentos son esterilizados con autoclave.
+          </li>
+          <li>
+            <strong>Materiales biocompatibles:</strong> Usamos materiales de
+            primera calidad aprobados internacionalmente.
+          </li>
+          <li>
+            <strong>Historia clínica digital:</strong> Seguimiento completo de
+            cada paciente en todos sus tratamientos.
+          </li>
+        </ul>
+      </section>
+      <a class="btn-volver" href="index.html">← Volver al inicio</a>
     </main>
-    <br /><br />
     <footer>
-      <div>
+      <div class="footer-contenido">
+        <div class="footer-marca">
+          <h2>CliniQdent</h2>
+          <p>Odontología integral y estética</p>
+        </div>
         <div>
           <h3>Síguenos</h3>
-          <div>
+          <div class="footer-redes">
             <img src="imagenes/facebook.png" alt="Facebook" />
-            <img src="imagenes/whatsapps.png" alt="WhatsApp" />
+            <a href="https://www.facebook.com" target="_blank"></a>
+
+            <img src="imagenes/whatsapps.png" alt="WhatsApp" /><a
+              href="https://www.whatsapp.com"
+              target="_blank"
+            ></a>
+
             <img src="imagenes/instagram.png" alt="Instagram" />
+            <a href="https://www.instagram.com" target="_blank"></a>
           </div>
-          <div>
+          <div class="footer-libro">
             <p>Libro de reclamaciones</p>
             <img
               src="imagenes/libro_reclamaciones.png"
@@ -107,7 +191,7 @@
         </div>
       </div>
 
-      <div>
+      <div class="footer-copy">
         <p>Copyright © 2026 CliniQdent. Todos los derechos reservados</p>
       </div>
     </footer>
