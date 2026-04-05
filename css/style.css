@@ -22,6 +22,8 @@ body {
   font-weight: 400;
   color: #2c3e50;
   line-height: 1.7;
+  padding-top: 20px;
+  padding-bottom: 40px;
 }
 h1,
 h2,
@@ -87,19 +89,21 @@ nav a:hover {
 .barra_navegacion {
   display: flex;
   flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
   gap: 8px;
 }
 main {
   max-width: 1100px;
-  margin: 40px auto;
-  padding: 40px 20px 60px;
+  margin: 20px auto;
+  padding: 20px 20px 60px;
 }
 section {
   margin-bottom: 60px;
 }
 .principal {
   text-align: center;
-  padding: 50px 20px 30px;
+  padding: 30px 20px 30px;
 }
 .principal h1 {
   font-size: 2.6rem;
@@ -385,6 +389,7 @@ section {
   display: flex;
   gap: 28px;
   align-items: flex-start;
+  flex-wrap: wrap;
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
 }
 .tratamiento-item img {
@@ -682,7 +687,7 @@ form button[type="submit"]:hover {
 footer {
   background-color: #1a2f38;
   color: #a8c8d4;
-  padding: 50px 40px 20px;
+  padding: 50px 40px 40px;
 }
 
 .footer-contenido {
@@ -751,262 +756,89 @@ footer p {
   max-width: 1100px;
   margin: 0 auto;
 }
-@media (max-width: 320px) {
-  main {
-    padding: 20px 10px;
-  }
-
-  .principal h1 {
-    font-size: 2rem;
-  }
-
-  .imagen_portada {
-    height: 250px;
-  }
-
-  .estadisticas {
+@media (max-width: 768px) {
+  nav {
+    display: flex;
     flex-direction: column;
-    gap: 15px;
+    align-items: flex-start;
+    padding: 10px 20px;
   }
 
-  .stat-numero {
-    font-size: 1.8rem;
+  .barra_navegacion {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    gap: 10px;
+    width: 100%;
+    max-width: 720px;
+  }
+
+  nav a {
+    padding: 8px 12px;
+  }
+
+  .barra_navegacion a {
+    white-space: nowrap;
+  }
+
+  body {
+    padding-top: 100px;
   }
 
   .lista_tratamientos {
-    gap: 15px;
+    gap: 16px;
   }
 
   .lista_tratamientos li {
     width: 100%;
-  }
-
-  .video_conocenos {
     max-width: 100%;
   }
 
-  .testimonios-grid {
+  .testimonios-grid,
+  .contacto-info-grid,
+  .equipo-grid {
     flex-direction: column;
-  }
-
-  .cta-banner h2 {
-    font-size: 1.5rem;
-  }
-
-  .contacto-info-grid {
-    flex-direction: column;
-    gap: 15px;
-  }
-
-  .contacto-info-card {
-    padding: 20px;
-  }
-
-  .tabla_contactanos {
-    padding: 30px;
   }
 
   .canales-lista {
     flex-direction: column;
     gap: 15px;
   }
-
-  .footer-contenido {
-    flex-direction: column;
-    gap: 20px;
-  }
 }
+
 @media (max-width: 576px) {
+  main {
+    padding: 20px 15px 40px;
+  }
+
   .principal h1 {
-    font-size: 2.2rem;
-  }
-
-  .imagen_portada {
-    height: 300px;
-  }
-
-  .estadisticas {
-    padding: 30px 15px;
-  }
-
-  .stat-numero {
     font-size: 2rem;
   }
 
-  .lista_tratamientos li {
-    width: calc(50% - 12px);
+  nav a {
+    width: auto;
+    max-width: none;
   }
 
-  .video_conocenos {
-    max-width: 100%;
-  }
-
-  .testimonios-grid {
-    gap: 15px;
-  }
-
-  .cta-banner {
-    padding: 40px 15px;
-  }
-
-  .contacto-info-card {
-    padding: 30px;
-  }
-
-  .tabla_contactanos {
-    padding: 40px;
-  }
-
-  .canales-lista {
-    gap: 20px;
-  }
-
-  .footer-contenido {
-    gap: 25px;
-  }
-}
-@media (max-width: 768px) {
-  .principal h1 {
-    font-size: 2.4rem;
+  .barra_navegacion {
+    justify-content: center;
   }
 
   .imagen_portada {
-    height: 350px;
+    height: auto;
   }
 
-  .estadisticas {
-    padding: 35px 20px;
+  .boton_agenda_cita {
+    width: 100%;
   }
 
-  .stat-numero {
-    font-size: 2.2rem;
-  }
-
-  .lista_tratamientos li {
-    width: calc(33.33% - 16px);
-  }
-
-  .video_conocenos {
-    max-width: 100%;
-  }
-
-  .testimonios-grid {
+  .tratamiento-item {
     flex-direction: column;
+    padding: 20px;
   }
 
-  .cta-banner h2 {
-    font-size: 1.8rem;
-  }
-
-  .contacto-info-grid {
-    justify-content: center;
-  }
-
-  .contacto-info-card {
-    padding: 35px;
-    width: calc(50% - 5px);
-  }
-
-  .tabla_contactanos {
-    padding: 50px;
-  }
-
-  .canales-lista {
-    gap: 25px;
-  }
-
-  .footer-contenido {
-    justify-content: center;
-  }
-}
-@media (max-width: 992px) {
-  .principal h1 {
-    font-size: 2.5rem;
-  }
-
-  .imagen_portada {
-    height: 400px;
-  }
-
-  .estadisticas {
-    padding: 40px 20px;
-  }
-
-  .stat-numero {
-    font-size: 2.3rem;
-  }
-
-  .lista_tratamientos li {
-    width: calc(25% - 18px);
-  }
-
-  .video_conocenos {
-    max-width: 100%;
-  }
-
-  .testimonios-grid {
-    gap: 20px;
-  }
-
-  .cta-banner h2 {
-    font-size: 1.9rem;
-  }
-
-  .contacto-info-card {
-    width: calc(25% - 7.5px);
-  }
-
-  .tabla_contactanos {
-    padding: 60px;
-  }
-
-  .canales-lista {
-    gap: 30px;
-  }
-
-  .footer-contenido {
-    justify-content: space-between;
-  }
-}
-@media (max-width: 1200px) {
-  main {
-    max-width: 1000px;
-  }
-
-  .imagen_portada {
-    max-width: 900px;
-  }
-
-  .video_conocenos {
-    max-width: 700px;
-  }
-
-  .contacto-info-card {
-    width: calc(25% - 7.5px);
-  }
-
-  .tabla_contactanos {
-    max-width: 550px;
-  }
-}
-@media (min-width: 1201px) {
-  main {
-    max-width: 1200px;
-  }
-
-  .imagen_portada {
-    max-width: 1000px;
-  }
-
-  .video_conocenos {
-    max-width: 800px;
-  }
-
-  .contacto-info-card {
-    width: calc(25% - 7.5px);
-  }
-
-  .tabla_contactanos {
-    max-width: 600px;
+  .tratamiento-item img {
+    width: 100%;
+    height: auto;
   }
 }
