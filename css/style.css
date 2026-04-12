@@ -47,6 +47,7 @@ img {
   display: block;
   max-width: 100%;
 }
+
 nav {
   background-color: #ffffff;
   display: flex;
@@ -82,6 +83,7 @@ nav a:hover {
   padding: 6px 0;
   text-decoration: none;
 }
+
 .nav-logo:hover {
   background-color: transparent;
   color: #1e7f94;
@@ -98,6 +100,12 @@ main {
   margin: 20px auto;
   padding: 20px 20px 60px;
 }
+
+/*ajuste por incluir bootstrap*/
+.main-contact {
+  padding-top: 60px;
+}
+
 section {
   margin-bottom: 60px;
 }
@@ -133,12 +141,14 @@ section {
   font-size: 1rem;
   letter-spacing: 1px;
   border-color: transparent;
+  transition: transform 0.3s ease;
+  text-decoration: none;
 }
-.boton_agenda_cita a {
-  color: #ffffff;
-}
+
 .boton_agenda_cita:hover {
   background-color: #1e7f94;
+  color: #ffffff;
+  transform: scale(105%);
 }
 .estadisticas {
   background-color: #2a9db5;
@@ -213,12 +223,30 @@ section {
   object-fit: cover;
   display: block;
 }
+
+.lista_tratamientos img:hover {
+  transform: scale(105%);
+}
+
 .lista_tratamientos figcaption {
   padding: 14px 10px;
   font-weight: 600;
   font-size: 1rem;
   color: #6b7c8d;
 }
+
+.tratamiento-tag {
+  display: inline-block;
+  background-color: #d1eaf0;
+  color: #1e7f94;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  margin-bottom: 12px;
+}
+
 .testimonios h2 {
   margin-bottom: 24px;
 }
@@ -274,12 +302,14 @@ section {
   font-size: 1rem;
   letter-spacing: 1px;
   border-color: transparent;
-  display: inline;
+  display: inline-block;
+  transition: transform 0.3s ease;
 }
 
 .cta-banner .btn-cita:hover {
   background-color: #f4f9fb;
   color: #1e7f94;
+  transform: scale(1.1);
 }
 .nosotros-img {
   width: 100%;
@@ -353,10 +383,12 @@ section {
   color: #2a9db5;
   font-weight: 600;
   font-size: 0.9rem;
+  transition: transform 0.3s ease;
 }
 .btn-volver:hover {
   background-color: #2a9db5;
   color: #ffffff;
+  transform: scale(120%);
 }
 .tratamientos-intro {
   background-color: #ffffff;
@@ -400,6 +432,11 @@ section {
   flex-shrink: 0;
   border: 1px solid #d1eaf0;
 }
+
+.tratamiento-item img:hover {
+  transform: scale(105%);
+}
+
 .tratamiento-texto h3 {
   font-size: 1.15rem;
   margin-bottom: 10px;
@@ -460,11 +497,13 @@ section {
   font-size: 0.85rem;
   font-weight: 600;
   transition: background-color 0.2s ease;
+  transition: transform 0.3s ease;
 }
 
 .btn-agendar:hover {
   background-color: #1e7f94;
   color: #ffffff;
+  transform: scale(105%);
 }
 .sucursales-intro {
   margin-bottom: 40px;
@@ -502,6 +541,7 @@ section {
   border: 1px solid #d1eaf0;
   margin-top: 10px;
 }
+
 .horario-tabla {
   margin-top: 40px;
 }
@@ -584,6 +624,12 @@ form textarea:focus {
   gap: 10px;
 }
 
+.campo-checkbox input[type="checkbox"] {
+  margin: 0;
+  width: auto;
+  padding: 0;
+}
+
 .campo-checkbox label {
   font-size: 0.85rem;
   margin: 0;
@@ -597,12 +643,13 @@ form button[type="submit"] {
   font-family: "Inter", sans-serif;
   font-weight: 600;
   font-size: 0.95rem;
-
   align-self: flex-start;
+  transition: transform 0.3s ease;
 }
 
 form button[type="submit"]:hover {
   background-color: #1e7f94;
+  transform: scale(1.05);
 }
 .canales-lista {
   list-style: none;
@@ -684,6 +731,20 @@ form button[type="submit"]:hover {
 .faq-item p {
   font-size: 0.9rem;
 }
+
+/*Acordeón Bootstrap*/
+.accordion {
+  margin-top: 30px;
+}
+
+.accordion-item button {
+  color: #1e7f94;
+}
+
+.accordion-body {
+  color: #6b7c8d;
+}
+
 footer {
   background-color: #1a2f38;
   color: #a8c8d4;
